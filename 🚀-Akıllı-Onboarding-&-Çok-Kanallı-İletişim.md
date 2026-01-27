@@ -1,5 +1,3 @@
-# 🚀 Akıllı Onboarding & Çok Kanallı İletişim
-
 Bu modül, apartman yönetim süreçlerindeki en büyük zaman kaybını (iletişim ve veri girişi) ortadan kaldırmak için tasarlanmıştır. Kağıt çıktıları, telefon aramaları ve dil bariyerlerine son verir.
 
 ## 🌟 Özellikler ve Avantajlar
