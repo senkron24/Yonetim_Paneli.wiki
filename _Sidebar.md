@@ -23,7 +23,7 @@
 
 ### ⚙️ Sistem Ayarları
 * [⚙️ Ayarlar (Genel)](⚙%EF%B8%8F-Genel-Ayarlar-ve-Sistem-Yönetimi)
-* [✉️ Mail Ayarları](Personel-Demirbas-ve-Ayarlar#2-mail-ayarları-smtp)
+* [✉️ Mail Ayarları](📧-Mail-Ayarları-(SMTP-Konfigürasyonu))
 * [💬 WhatsApp Bağla](İletisim#whatsapp-entegrasyonu)
 
 ---
