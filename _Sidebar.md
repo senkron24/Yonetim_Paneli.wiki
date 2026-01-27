@@ -13,6 +13,10 @@
 * [⚡ Hızlı İşlemler](Genel-Bakis-ve-Dashboard#hızlı-i̇şlemler-modülü)
 * [🏦 Toplu Borçlandırma](Finansal-Yonetim#toplu-borçlandırma-aidat-dağıtımı)
 
+### 🛠️ İdari ve Teknik
+* [👔 Personel ve Demirbaş](Personel-Demirbas-ve-Ayarlar)
+* [⚙️ Sistem Ayarları](Personel-Demirbas-ve-Ayarlar#sistem-ayarları)
+
 ### 📢 İletişim & Araçlar
 * [📱 WhatsApp ve Duyurular](Iletisim-ve-Duyurular)
 * [📄 Raporlar ve Analiz](Finansal-Yonetim#raporlar-ve-analiz)
