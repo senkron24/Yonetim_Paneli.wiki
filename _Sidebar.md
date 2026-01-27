@@ -29,7 +29,6 @@
 ---
 
 ### 🔗 Hızlı Bağlantılar
-* [📥 Projeyi İndir (Zip)](https://github.com/senkron24/Yonetim_Paneli/archive/refs/heads/main.zip)
 * [🐛 Hata Bildir](https://github.com/senkron24/Yonetim_Paneli/issues)
 * [⭐ GitHub Repo](https://github.com/senkron24/Yonetim_Paneli)
 
