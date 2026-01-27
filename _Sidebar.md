@@ -5,7 +5,7 @@
 
 ### 💰 Finansal Yönetim
 * [⚖️ Bütçe ve İşletme Projesi](⚖%EF%B8%8F-Bütçe-&-İşletme-Projesi)
-* [📚 Toplu Borçlandırma](https://github.com/senkron24/Yonetim_Paneli/wiki/%F0%9F%93%9A-Toplu-Bor%C3%A7land%C4%B1rma-(Aidat-ve-Gider-Da%C4%9F%C4%B1t%C4%B1m%C4%B1))
+* [📚 Toplu Borçlandırma](📚-Toplu-Borçlandırma-(Aidat-ve-Gider-Dağıtımı)
 * [💵 Gelir / Gider](Finansal-Yonetim-ve-Muhasebe)
 * [📁 Kasa & Banka](kasa-ve-banka-hesapları)
 
