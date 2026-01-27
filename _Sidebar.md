@@ -4,11 +4,11 @@
 * [📊 Genel Bakış ve Dashboard](https://github.com/senkron24/Yonetim_Paneli/wiki/%F0%9F%93%8A-Ana-Kumanda-Merkezi-(Dashboard))
 
 ### 👥 Sakin Yönetimi
-* [👥 Sakin ve Daire Listesi](Sakin-ve-Daire-Yönetimi)
-* [💰 Cari Hesap ve Makbuz](Cari-Hesap-ve-Dijital-Makbuz)
+* [👥 Sakin ve Daire Listesi](https://github.com/senkron24/Yonetim_Paneli/wiki/%F0%9F%91%A5-Sakin-ve-Daire-Y%C3%B6netimi)
+* [💰 Cari Hesap ve Makbuz](https://github.com/senkron24/Yonetim_Paneli/wiki/%F0%9F%92%B0-Cari-Hesap-ve-Ak%C4%B1ll%C4%B1-Detay-Y%C3%B6netimi)
 
 ### 💸 Finansal İşlemler
-* [🧾 Muhasebe ve Kasa](Finansal-Yonetim)
+* [🧾 Muhasebe ve Kasa](https://github.com/senkron24/Yonetim_Paneli/wiki/%F0%9F%93%84-Finansal-Y%C3%B6netim-ve-Muhasebe)
 * [⚡ Hızlı İşlemler](Genel-Bakis-ve-Dashboard#hızlı-i̇şlemler-modülü)
 * [🏦 Toplu Borçlandırma](Finansal-Yonetim#toplu-borçlandırma-aidat-dağıtımı)
 
