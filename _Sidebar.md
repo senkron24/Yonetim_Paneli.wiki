@@ -17,7 +17,7 @@
 ### 📊 Analiz & İletişim
 * [📊 Raporlar & Analiz](📊-Raporlar-ve-Finansal-Analiz)
 * [📢 Duyuru Yönetimi](📢--Duyuru-Yönetimi)
-* [🚀 Akıllı Onboarding & İletişim](https://github.com/senkron24/Yonetim_Paneli/wiki/%F0%9F%9A%80-Ak%C4%B1ll%C4%B1-Onboarding-&-%C3%87ok-Kanall%C4%B1-%C4%B0leti%C5%9Fim)
+* [🚀 Akıllı Onboarding & İletişim](🚀-Akıllı-Onboarding-&-Çok-Kanallı-İletişim)
 
 ---
 
