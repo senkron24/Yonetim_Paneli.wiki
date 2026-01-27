@@ -7,7 +7,7 @@
 * [⚖️ Bütçe ve İşletme Projesi](Finansal-Yonetim-ve-Muhasebe#bütçe-ve-işletme-projesi)
 * [📚 Toplu Borçlandırma](https://github.com/senkron24/Yonetim_Paneli/wiki/%F0%9F%93%9A-Toplu-Bor%C3%A7land%C4%B1rma-(Aidat-ve-Gider-Da%C4%9F%C4%B1t%C4%B1m%C4%B1))
 * [💵 Gelir / Gider](Finansal-Yonetim-ve-Muhasebe)
-* [📁 Kasa & Banka](Finansal-Yonetim-ve-Muhasebe#kasa-ve-banka-hesapları)
+* [📁 Kasa & Banka](kasa-ve-banka-hesapları)
 
 ### 👥 Sakin & Personel Yönetimi
 * [👥 Sakinler & Aidat](https://github.com/senkron24/Yonetim_Paneli/wiki/%F0%9F%91%A5-Sakin-ve-Daire-Y%C3%B6netimi)
