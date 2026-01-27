@@ -20,7 +20,7 @@ Yönetim panelinin sağ tarafında bulunan **Hızlı Sakin Kaydı** alanından y
 * **Uyruk Seçimi:** `TR` veya `EN` seçimi, gönderilecek mesajların dilini belirler.
 * **Birim Tipi:** `Daire` (Ev) veya `Dükkan` (İşyeri) ayrımı yapın. Bu ayrım raporlamalarda kritiktir.
 
-![Hızlı Sakin Kaydı Formu](https://github.com/user-attachments/assets/ornek-resim-linki-buraya)
+![Hızlı Sakin Kaydı Formu](https://raw.githubusercontent.com/senkron24/Yonetim_Paneli/refs/heads/main/users2.png)
 *(Yukarıdaki alana `image_31ee01.png` görselinizi sürükleyip bırakabilirsiniz)*
 
 ### 2. Hoş Geldin Mesajı Gönderimi
