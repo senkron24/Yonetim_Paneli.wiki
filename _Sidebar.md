@@ -15,7 +15,7 @@
 * [📦 Demirbaş & Envanter](📦-Demirbaş-ve-Envanter-Takibi)
 
 ### 📊 Analiz & İletişim
-* [📊 Raporlar & Analiz](Finansal-Yonetim#raporlar-ve-analiz)
+* [📊 Raporlar & Analiz](📊-Raporlar-ve-Finansal-Analiz)
 * [📢 Duyurular](İletişim-Merkezi-ve-Duyurular#toplu-duyuru-sistemi)
 * [🚀 Akıllı Onboarding & İletişim](https://github.com/senkron24/Yonetim_Paneli/wiki/%F0%9F%9A%80-Ak%C4%B1ll%C4%B1-Onboarding-&-%C3%87ok-Kanall%C4%B1-%C4%B0leti%C5%9Fim)
 
