@@ -1,7 +1,7 @@
 ## 📑 İçindekiler
 
 * [🏠 Proje Hakkında (Ana Sayfa)](Home)
-* [🏠 Özet Durum (Dashboard)](https://github.com/senkron24/Yonetim_Paneli/wiki/%F0%9F%93%8A-Ana-Kumanda-Merkezi-(Dashboard))
+* [🏠 Özet Durum (Dashboard)](📊-Ana-Kumanda-Merkezi-(Dashboard))
 
 ### 💰 Finansal Yönetim
 * [⚖️ Bütçe ve İşletme Projesi](⚖%EF%B8%8F-Bütçe-&-İşletme-Projesi)
