@@ -6,7 +6,7 @@
 ### 💰 Finansal Yönetim
 * [⚖️ Bütçe ve İşletme Projesi](⚖%EF%B8%8F-Bütçe-&-İşletme-Projesi)
 * [📚 Toplu Borçlandırma](📚-Toplu-Borçlandırma-(Aidat-ve-Gider-Dağıtımı))
-* [💵 Gelir / Gider](Finansal-Yonetim-ve-Muhasebe)
+* [💵 Gelir / Gider](💵-Gelir---Gider-Yönetimi-(Muhasebe))
 * [📁 Kasa & Banka](kasa-ve-banka-hesapları)
 
 ### 👥 Sakin & Personel Yönetimi
