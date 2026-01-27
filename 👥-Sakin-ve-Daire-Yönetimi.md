@@ -14,7 +14,7 @@ Bu modül, apartman/site sakinlerinin kayıt altına alındığı, iletişim bil
 
 Sağ taraftaki panel, karmaşık formlarla uğraşmadan hızlıca kayıt oluşturmanızı sağlar.
 
-![Hızlı Sakin Kaydı Formu](image_31ee01.png_LINKINI_BURAYA_YAPISTIR)
+![Hızlı Sakin Kaydı Formu](https://raw.githubusercontent.com/senkron24/Yonetim_Paneli/refs/heads/main/users2.png)
 *(Yukarıdaki `image_31ee01.png` görselini buraya ekleyin)*
 
 1. **Uyruk / Dil:** Yabancı sakinler için `EN` seçerseniz, "Hoş Geldin" ve "Borç Hatırlatma" mesajları otomatik olarak İngilizce gider.
