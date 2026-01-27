@@ -8,28 +8,42 @@ Bu modül, apartman/site sakinlerinin kayıt altına alındığı, iletişim bil
 * **Akıllı Birim Ayrımı:** Kayıt esnasında yapılan **🏠 Daire** veya **🛍️ Dükkan** seçimi, ilerideki raporlamalarda ve aidat dağıtımlarında otomatik filtreleme sağlar.
 * **Çoklu Dil Altyapısı:** Sakinin tercih ettiği dile göre (TR/EN) sistem, gönderilecek bildirimlerin dilini otomatik ayarlar.
 
-## 🚀 Hızlı İşlem Menüsü (Actions)
+---
 
-Sakin listesindeki her satırın sağında bulunan butonlar, o sakinle ilgili en sık yapılan işlemlere tek tıkla ulaşmanızı sağlar:
+## 🛠️ Yeni Sakin Ekleme (Onboarding)
 
-| İkon | İşlev | Açıklama |
-| :--- | :--- | :--- |
-| 👁️ | **Detay** | Sakinin cari hesap ekstresine ve işlem geçmişine gider. |
-| 🟡 **WA** | **Borç Hatırlat (WhatsApp)** | Güncel bakiyeyi hesaplar ve WhatsApp üzerinden hazır şablonla gönderir. |
-| 🔵 **Mail** | **Borç Hatırlat (E-Posta)** | Resmi bir dil ile borç dökümünü e-posta olarak iletir. |
-| 🟢 **WA** | **Giriş Bilgisi** | "Hoş Geldin" mesajını, kullanıcı adı ve şifresiyle birlikte WhatsApp'tan atar. |
-| ✏️ | **Düzenle** | Kişi bilgilerini, ev sahibi/kiracı durumunu veya birim tipini günceller. |
-| ⛔ | **Hızlı Borç** | Sadece bu kişiye özel (Örn: Cam kırılması cezası) manuel borç ekler. |
-| 💵 | **Hızlı Tahsilat** | Kasaya girmeden, liste üzerinden hızlıca ödeme almanızı sağlar. |
+Sağ taraftaki panel, karmaşık formlarla uğraşmadan hızlıca kayıt oluşturmanızı sağlar.
+
+![Hızlı Sakin Kaydı Formu](image_31ee01.png_LINKINI_BURAYA_YAPISTIR)
+*(Yukarıdaki `image_31ee01.png` görselini buraya ekleyin)*
+
+1. **Uyruk / Dil:** Yabancı sakinler için `EN` seçerseniz, "Hoş Geldin" ve "Borç Hatırlatma" mesajları otomatik olarak İngilizce gider.
+2. **Oturum Tipi:** Ev Sahibi veya Kiracı ayrımı yapın (İletişim önceliği için önemlidir).
+3. **Birim Tipi (Kritik):**
+    * 🏠 **Daire:** Standart konutlar. (Blok rengine göre otomatik etiketlenir).
+    * 🛍️ **Dükkan:** Ticari üniteler. (Sarı/Turuncu renk ile raporda ayrışır).
 
 ---
 
-## 🛠️ Nasıl Kullanılır?
+## 🚀 Liste Görünümü ve Hızlı İşlemler
 
-### Yeni Sakin Ekleme
-1. Sağ paneldeki formu doldurun.
-2. **Uyruk Seçimi:** Yabancı sakinler için `EN` seçerseniz, tüm mesajlar İngilizce gider.
-3. **Birim Tipi:** İşyeri ise `Dükkan`, konut ise `Daire` seçeneğini işaretleyin. Bu seçim raporlarda renkli ikonlarla (🛍️/🏠) belirtilir.
-4. **Kaydet** butonuna basın.
+Sakin listesi, bloklara göre renklendirilmiş akıllı etiketler kullanır. Bu sayede A Blok ile B Blok sakinlerini görsel olarak ayırt etmek kolaylaşır.
 
-> **İpucu:** Kayıt sonrası yeşil WhatsApp butonuna basarak sakine "Hoş Geldin" mesajını anında iletebilirsiniz.
+![Renkli Sakin Listesi](image_24b438.png_LINKINI_BURAYA_YAPISTIR)
+*(Yukarıdaki `image_24b438.png` görselini buraya ekleyin)*
+
+### Aksiyon Butonları (İşlevler)
+
+Tablonun en sağındaki buton grubu, o sakinle ilgili kritik işlemleri tek tıkla yapmanızı sağlar:
+
+| İkon | Renk | İşlev | Açıklama |
+| :--- | :--- | :--- | :--- |
+| 👁️ | Gri | **Detay** | Sakinin cari hesap ekstresine (User Detail) gider. |
+| 🟡 | Sarı | **Borç WA** | Güncel bakiyeyi hesaplar ve WhatsApp üzerinden hazır şablonla gönderir. |
+| 🔵 | Mavi | **Borç Mail** | Resmi bir dil ile detaylı borç dökümünü e-posta olarak iletir. |
+| 🟢 | Yeşil | **Giriş Bilgisi** | "Hoş Geldin" mesajını, kullanıcı adı ve şifresiyle birlikte WhatsApp'tan atar. |
+| ✏️ | Siyah | **Düzenle** | Kişi bilgilerini, ev sahibi/kiracı durumunu günceller. |
+| ⛔ | Kırmızı | **Hızlı Borç** | Sadece bu kişiye özel (Örn: Cam kırılması cezası) manuel borç ekler. |
+| 💵 | Yeşil | **Hızlı Tahsilat** | Kasaya girmeden, liste üzerinden hızlıca ödeme almanızı sağlar. |
+
+> **İpucu:** Yabancı bir sakine (`EN` seçili) Sarı WhatsApp butonuna bastığınızda mesaj otomatik olarak *"Dear Resident, Your total debt is..."* şeklinde gider.
