@@ -2,7 +2,7 @@
 
 Yönetim paneline giriş yaptığınızda sizi karşılayan bu ekran, sitenizin finansal sağlığını tek bakışta görmeniz için tasarlanmıştır. Karmaşık raporlara girmeden anlık nakit durumunu buradan yönetebilirsiniz.
 
-![Dashboard Genel Görünüm](https://raw.githubusercontent.com/senkron24/Yonetim_Paneli/main/images/index2.png)
+![Dashboard Genel Görünüm](https://raw.githubusercontent.com/senkron24/Yonetim_Paneli/refs/heads/main/index2.png)
 *(Yukarıdaki alana `index2.png` görselini ekleyin)*
 
 ## 🚀 Özet Kartlar (KPIs)
