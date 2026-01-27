@@ -1,5 +1,3 @@
-# 📊 Ana Kumanda Merkezi (Dashboard)
-
 Yönetim paneline giriş yaptığınızda sizi karşılayan bu ekran, sitenizin finansal sağlığını tek bakışta görmeniz için tasarlanmıştır. Karmaşık raporlara girmeden anlık nakit durumunu buradan yönetebilirsiniz.
 
 > [!NOTE]
