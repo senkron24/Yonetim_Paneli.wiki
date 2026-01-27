@@ -1,6 +1,6 @@
 Toplu borçlandırma modülü, yüzlerce daireye saniyeler içinde aidat, demirbaş veya ek gider yansıtmanıza olanak tanıyan profesyonel bir araçtır. Tek tek işlem yapma zahmetini ortadan kaldırır ve veri giriş hatalarını minimize eder.
 
-![Toplu Borçlandırma Ekranı](https://raw.githubusercontent.com/senkron24/Yonetim_Paneli/refs/heads/main/bulk_debt_sample.png)
+![Toplu Borçlandırma Ekranı](https://github.com/senkron24/Yonetim_Paneli/blob/main/toplu_borclandirma2.png)
 
 ## 🎯 Esnek Hedefleme Seçenekleri
 Borçlandırma yaparken tüm siteye yüklenmek zorunda değilsiniz. Sistem üç farklı hedefleme katmanı sunar:
