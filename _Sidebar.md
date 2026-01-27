@@ -9,9 +9,11 @@
 * [🚀 Akıllı Onboarding & Çok Kanallı İletişim](https://github.com/senkron24/Yonetim_Paneli/wiki/%F0%9F%9A%80-Ak%C4%B1ll%C4%B1-Onboarding-&-%C3%87ok-Kanall%C4%B1-%C4%B0leti%C5%9Fim)
 
 ### 💸 Finansal İşlemler
-* [🧾 Muhasebe ve Kasa](https://github.com/senkron24/Yonetim_Paneli/wiki/%F0%9F%93%84-Finansal-Y%C3%B6netim-ve-Muhasebe)
+* [🧾 Gelir / Gider (Muhasebe)](Finansal-Yonetim-ve-Muhasebe)
+* [🏦 Kasa & Banka](Finansal-Yonetim-ve-Muhasebe#kasa-ve-banka-hesapları)
+* [⚡ Toplu Borçlandırma](Finansal-Yonetim-ve-Muhasebe#toplu-borçlandırma-aidat-dağıtımı)
 * [⚡ Hızlı İşlemler](Genel-Bakis-ve-Dashboard#hızlı-i̇şlemler-modülü)
-* [🏦 Toplu Borçlandırma](Finansal-Yonetim#toplu-borçlandırma-aidat-dağıtımı)
+* [⚖️ Bütçe & Planlama](Personel-Demirbas-ve-Ayarlar#bütçe-ve-planlama)
 
 ### 🛠️ İdari ve Teknik
 * [👔 Personel ve Demirbaş](Personel-Demirbas-ve-Ayarlar)
