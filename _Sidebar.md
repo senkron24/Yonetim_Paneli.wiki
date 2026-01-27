@@ -1,7 +1,7 @@
 ## 📑 İçindekiler
 
 * [🏠 Proje Hakkında (Ana Sayfa)](Home)
-* [📊 Genel Bakış ve Dashboard](Genel-Bakis-ve-Dashboard)
+* [📊 Genel Bakış ve Dashboard](https://github.com/senkron24/Yonetim_Paneli/wiki/%F0%9F%93%8A-Ana-Kumanda-Merkezi-(Dashboard))
 
 ### 👥 Sakin Yönetimi
 * [👥 Sakin ve Daire Listesi](Sakin-ve-Daire-Yönetimi)
