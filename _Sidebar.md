@@ -12,7 +12,7 @@
 ### 👥 Sakin & Personel Yönetimi
 * [👥 Sakinler & Aidat](https://github.com/senkron24/Yonetim_Paneli/wiki/%F0%9F%91%A5-Sakin-ve-Daire-Y%C3%B6netimi)
 * [👔 Personel](👔-Personel-Yönetimi-ve-Cari-Takip)
-* [📦 Demirbaş & Envanter](Personel-Demirbas-ve-Ayarlar#demirbaş-ve-envanter-takibi)
+* [📦 Demirbaş & Envanter](📦-Demirbaş-ve-Envanter-Takibi)
 
 ### 📊 Analiz & İletişim
 * [📊 Raporlar & Analiz](Finansal-Yonetim#raporlar-ve-analiz)
