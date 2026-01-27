@@ -29,8 +29,7 @@ Sağ taraftaki panel, karmaşık formlarla uğraşmadan hızlıca kayıt oluştu
 
 Sakin listesi, bloklara göre renklendirilmiş akıllı etiketler kullanır. Bu sayede A Blok ile B Blok sakinlerini görsel olarak ayırt etmek kolaylaşır.
 
-![Renkli Sakin Listesi](image_24b438.png_LINKINI_BURAYA_YAPISTIR)
-*(Yukarıdaki `image_24b438.png` görselini buraya ekleyin)*
+![Renkli Sakin Listesi](https://raw.githubusercontent.com/senkron24/Yonetim_Paneli/refs/heads/main/users2.png)
 
 ### Aksiyon Butonları (İşlevler)
 
