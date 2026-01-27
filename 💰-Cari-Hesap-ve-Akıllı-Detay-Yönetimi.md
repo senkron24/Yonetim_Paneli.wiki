@@ -4,12 +4,17 @@ Her sakinin kendine ait finansal karnesidir. Borçlar, ödemeler, gecikme faizle
 
 ## 📊 Akıllı Bakiye Sistemi
 
-Sistem, klasik muhasebe programlarından farklı olarak **"Akıllı Eşleştirme"** yapar.
-* Eğer sakin parça parça ödeme yapıyorsa, sistem bu ödemeleri en eski borçtan başlayarak otomatik kapatır.
-* Ekstrenin en altında bulunan **Durum Kartı**, sakinin güncel durumunu renk kodlarıyla gösterir:
+Sistem, klasik muhasebe programlarından farklı olarak **"Akıllı Eşleştirme" (FIFO)** yapar.
+* Eğer sakin parça parça ödeme yapıyorsa, sistem bu ödemeleri en eski borçtan başlayarak kapatır.
+* Ekstrenin en altında bulunan **Durum Kartı**, sakinin güncel durumunu gösterir:
     * 🔴 **Kırmızı:** Borçlu (Ödeme yapması gerekiyor)
     * 🟢 **Yeşil:** Alacaklı (Fazla ödemesi var, sonraki aydan düşülecek)
     * 🔘 **Gri:** Borcu Yok (Hesap dengede)
+
+![Borç Listesi ve Etiketler](image_24a8b7.png_LINKINI_BURAYA_YAPISTIR)
+*(Yukarıdaki `image_24a8b7.png` görselini buraya ekleyin - Etiketlerin göründüğü güzel bir örnek)*
+
+---
 
 ## 🧾 Dijital Makbuz ve Tahsilat
 
@@ -26,10 +31,13 @@ Yapılan her tahsilatın yanında bulunan butonlar sayesinde:
 * **WhatsApp İkonu:** Sakinin telefonuna, indirilebilir PDF linki içeren dijital bir makbuz mesajı gönderir.
 * **Yazıcı İkonu:** Klasik A4 veya Termal yazıcı çıktısı almak için resmi formatta makbuz oluşturur.
 
+---
+
 ## 📋 Ekstre Tablosunu Okuma
 
-Tabloda her işlem satırı renklendirilmiştir:
-* **Sarı Etiketler (Aidat, Demirbaş vb.):** Site sakinine tahakkuk ettirilen borçlardır.
+Tabloda her işlem satırı kategorisine göre renklendirilmiştir ve detaylandırılmıştır:
+
+* **Sarı Etiketler (Aidat, Demirbaş vb.):** Site sakinine tahakkuk ettirilen borçlardır. Üzerinde borcun türü yazar.
 * **Yeşil Satırlar:** Sakinin yaptığı ödemelerdir.
 * **Kırmızı Tarih:** Vadesi geçmiş ve ödenmemiş borçları gösterir.
 
