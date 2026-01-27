@@ -6,6 +6,7 @@
 ### 👥 Sakin Yönetimi
 * [👥 Sakin ve Daire Listesi](https://github.com/senkron24/Yonetim_Paneli/wiki/%F0%9F%91%A5-Sakin-ve-Daire-Y%C3%B6netimi)
 * [💰 Cari Hesap ve Makbuz](https://github.com/senkron24/Yonetim_Paneli/wiki/%F0%9F%92%B0-Cari-Hesap-ve-Ak%C4%B1ll%C4%B1-Detay-Y%C3%B6netimi)
+* [🚀 Akıllı Onboarding & Çok Kanallı İletişim](https://github.com/senkron24/Yonetim_Paneli/wiki/%F0%9F%9A%80-Ak%C4%B1ll%C4%B1-Onboarding-&-%C3%87ok-Kanall%C4%B1-%C4%B0leti%C5%9Fim)
 
 ### 💸 Finansal İşlemler
 * [🧾 Muhasebe ve Kasa](https://github.com/senkron24/Yonetim_Paneli/wiki/%F0%9F%93%84-Finansal-Y%C3%B6netim-ve-Muhasebe)
