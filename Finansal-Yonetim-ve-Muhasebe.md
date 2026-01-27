@@ -2,7 +2,7 @@
 
 Bu modül, sitenin gelecekteki giderlerini tahmin etmek ve bu veriler ışığında **daire başına düşecek aidat miktarını** yasal bir zeminde (İşletme Projesi) hesaplamak için kullanılır.
 
-![İşletme Projesi Ekranı](https://raw.githubusercontent.com/senkron24/Yonetim_Paneli/refs/heads/main/budget_sample.png)
+![İşletme Projesi Ekranı](https://github.com/senkron24/Yonetim_Paneli/blob/main/Butce2.png)
 
 ### 📑 İşletme Projesi Nedir?
 634 Sayılı Kat Malikleri Kanunu'na göre yönetimin bir sonraki dönem için hazırladığı tahmini bütçedir. Sistem bu süreci şu adımlarla yönetir:
