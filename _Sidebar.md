@@ -24,7 +24,7 @@
 ### ⚙️ Sistem Ayarları
 * [⚙️ Ayarlar (Genel)](⚙%EF%B8%8F-Genel-Ayarlar-ve-Sistem-Yönetimi)
 * [✉️ Mail Ayarları](📧-Mail-Ayarları-(SMTP-Konfigürasyonu))
-* [💬 WhatsApp Bağla](İletisim#whatsapp-entegrasyonu)
+* [💬 WhatsApp Bağla](💬-WhatsApp-Bağlantısı-ve-Cihaz-Yönetimi)
 
 ---
 
