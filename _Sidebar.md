@@ -4,7 +4,7 @@
 * [🏠 Özet Durum (Dashboard)](https://github.com/senkron24/Yonetim_Paneli/wiki/%F0%9F%93%8A-Ana-Kumanda-Merkezi-(Dashboard))
 
 ### 💰 Finansal Yönetim
-* [⚖️ Bütçe ve İşletme Projesi](Finansal-Yonetim-ve-Muhasebe#bütçe-ve-işletme-projesi)
+* [⚖️ Bütçe ve İşletme Projesi](⚖️ Bütçe & İşletme Projesi)
 * [📚 Toplu Borçlandırma](https://github.com/senkron24/Yonetim_Paneli/wiki/%F0%9F%93%9A-Toplu-Bor%C3%A7land%C4%B1rma-(Aidat-ve-Gider-Da%C4%9F%C4%B1t%C4%B1m%C4%B1))
 * [💵 Gelir / Gider](Finansal-Yonetim-ve-Muhasebe)
 * [📁 Kasa & Banka](kasa-ve-banka-hesapları)
