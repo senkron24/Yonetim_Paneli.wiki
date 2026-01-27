@@ -1,5 +1,3 @@
-## ⚖️ Bütçe ve İşletme Projesi
-
 Bu modül, sitenin gelecekteki giderlerini tahmin etmek ve bu veriler ışığında **daire başına düşecek aidat miktarını** yasal bir zeminde (İşletme Projesi) hesaplamak için kullanılır.
 
 ![İşletme Projesi Ekranı](https://github.com/senkron24/Yonetim_Paneli/blob/main/Butce2.png)
