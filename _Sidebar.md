@@ -20,10 +20,18 @@
 * [⚙️ Sistem Ayarları](Personel-Demirbas-ve-Ayarlar#sistem-ayarları)
 
 ### 📢 İletişim & Araçlar
-* [📱 WhatsApp ve Duyurular](Iletisim-ve-Duyurular)
+* [📢 Duyurular](İletişim-Merkezi-ve-Duyurular#toplu-duyuru-sistemi)
+* [📱 WhatsApp Bağlantısı](İletişim-Merkezi-ve-Duyurular#whatsapp-entegrasyonu)
+* [📄 Costum Mail Yonetmi](Finansal-Yonetim#raporlar-ve-analiz)
 * [📄 Raporlar ve Analiz](Finansal-Yonetim#raporlar-ve-analiz)
 
 ---
+
+### ⚙️ Ayarlar
+* [⚙️ Genel Ayarlar](Personel-Demirbas-ve-Ayarlar#sistem-ayarları)
+* [📧 Mail Ayarları (SMTP)](Personel-Demirbas-ve-Ayarlar#2-mail-ayarları-smtp)
+
+--
 
 ### 🔗 Bağlantılar
 * [📥 Projeyi İndir (Zip)](https://github.com/senkron24/Yonetim_Paneli/archive/refs/heads/main.zip)
