@@ -1,5 +1,3 @@
-# 👥 Sakin ve Daire Yönetimi
-
 Bu modül, apartman/site sakinlerinin kayıt altına alındığı, iletişim bilgilerinin yönetildiği ve borç/alacak durumlarının anlık takip edildiği ana kumanda merkezidir.
 
 ## 🌟 Temel Özellikler
