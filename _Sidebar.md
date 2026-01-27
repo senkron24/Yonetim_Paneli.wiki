@@ -11,26 +11,26 @@
 ### 💸 Finansal İşlemler
 * [🧾 Gelir / Gider (Muhasebe)](Finansal-Yonetim-ve-Muhasebe)
 * [🏦 Kasa & Banka](Finansal-Yonetim-ve-Muhasebe#kasa-ve-banka-hesapları)
-* [⚡ Toplu Borçlandırma](Finansal-Yonetim-ve-Muhasebe#toplu-borçlandırma-aidat-dağıtımı)
+* [📚 Toplu Borçlandırma](Finansal-Yonetim-ve-Muhasebe#toplu-borçlandırma-aidat-dağıtımı)
 * [⚡ Hızlı İşlemler](Genel-Bakis-ve-Dashboard#hızlı-i̇şlemler-modülü)
 * [⚖️ Bütçe & Planlama](Personel-Demirbas-ve-Ayarlar#bütçe-ve-planlama)
 
 ### 🛠️ İdari ve Teknik
 * [👔 Personel ve Demirbaş](Personel-Demirbas-ve-Ayarlar)
-* [⚙️ Sistem Ayarları](Personel-Demirbas-ve-Ayarlar#sistem-ayarları)
+* [🪑 Demirbaş & Envanter](Personel-Demirbas-ve-Ayarlar#demirbaş-ve-envanter-takibi)
 
 ### 📢 İletişim & Araçlar
 * [📢 Duyurular](İletişim-Merkezi-ve-Duyurular#toplu-duyuru-sistemi)
 * [📱 WhatsApp Bağlantısı](İletişim-Merkezi-ve-Duyurular#whatsapp-entegrasyonu)
-* [📄 Costum Mail Yonetmi](Finansal-Yonetim#raporlar-ve-analiz)
-* [📄 Raporlar ve Analiz](Finansal-Yonetim#raporlar-ve-analiz)
+* [📨 Costum Mail Yonetmi](Finansal-Yonetim#raporlar-ve-analiz)
+* [📊 Raporlar ve Analiz](Finansal-Yonetim#raporlar-ve-analiz)
 
 ---
 
 ### ⚙️ Ayarlar
 * [⚙️ Genel Ayarlar](Personel-Demirbas-ve-Ayarlar#sistem-ayarları)
 * [📧 Mail Ayarları (SMTP)](Personel-Demirbas-ve-Ayarlar#2-mail-ayarları-smtp)
-
+* [📱 WhatsApp Ayarlari ](İletisim#whatsapp-entegrasyonu)
 --
 
 ### 🔗 Bağlantılar
