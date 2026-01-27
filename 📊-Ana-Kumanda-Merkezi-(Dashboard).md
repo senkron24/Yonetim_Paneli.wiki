@@ -39,7 +39,7 @@ Son 6 ayın **Gelir (Mavi)** ve **Gider (Pembe)** dengesini yan yana kıyaslar. 
 
 Dashboard'un sağ üst köşesindeki **"İşlem Ekle"** butonu, sizi 3 sekmeli özel bir pencereye götürür. Burası menüler arasında kaybolmadan en sık yapılan işlemleri kaydetmek içindir.
 
-![Hızlı İşlemler Ekranı](https://raw.githubusercontent.com/senkron24/Yonetim_Paneli/main/images/image_22ee1f.png)
+![Hızlı İşlemler Ekranı](https://raw.githubusercontent.com/senkron24/Yonetim_Paneli/refs/heads/main/hizliislem.png)
 *(Yukarıdaki alana `image_22ee1f.png` görselini ekleyin)*
 
 ### Sekme 1: Aidat ve Sakin Tahsilatı
