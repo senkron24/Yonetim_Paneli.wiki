@@ -10,7 +10,7 @@
 * [📁 Kasa & Banka](🏦-Kasa-&-Banka-Hesapları)
 
 ### 👥 Sakin & Personel Yönetimi
-* [👥 Sakinler & Aidat](https://github.com/senkron24/Yonetim_Paneli/wiki/%F0%9F%91%A5-Sakin-ve-Daire-Y%C3%B6netimi)
+* [👥 Sakinler & Aidat](👥-Sakin-ve-Daire-Yönetimi)
 * [👔 Personel](👔-Personel-Yönetimi-ve-Cari-Takip)
 * [📦 Demirbaş & Envanter](📦-Demirbaş-ve-Envanter-Takibi)
 
