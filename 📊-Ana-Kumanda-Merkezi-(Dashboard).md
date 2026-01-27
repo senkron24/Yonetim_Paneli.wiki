@@ -3,7 +3,6 @@
 Yönetim paneline giriş yaptığınızda sizi karşılayan bu ekran, sitenizin finansal sağlığını tek bakışta görmeniz için tasarlanmıştır. Karmaşık raporlara girmeden anlık nakit durumunu buradan yönetebilirsiniz.
 
 ![Dashboard Genel Görünüm](https://raw.githubusercontent.com/senkron24/Yonetim_Paneli/refs/heads/main/index2.png)
-*(Yukarıdaki alana `index2.png` görselini ekleyin)*
 
 ## 🚀 Özet Kartlar (KPIs)
 
@@ -40,7 +39,6 @@ Son 6 ayın **Gelir (Mavi)** ve **Gider (Pembe)** dengesini yan yana kıyaslar. 
 Dashboard'un sağ üst köşesindeki **"İşlem Ekle"** butonu, sizi 3 sekmeli özel bir pencereye götürür. Burası menüler arasında kaybolmadan en sık yapılan işlemleri kaydetmek içindir.
 
 ![Hızlı İşlemler Ekranı](https://raw.githubusercontent.com/senkron24/Yonetim_Paneli/refs/heads/main/hizliislem.png)
-*(Yukarıdaki alana `image_22ee1f.png` görselini ekleyin)*
 
 ### Sekme 1: Aidat ve Sakin Tahsilatı
 * **Blok ve Daire Seçimi:** Seçim yaptığınız anda sistem, o dairenin güncel bakiyesini ekrana getirir ("Borçlu" veya "Alacaklı" uyarısı verir).
