@@ -1,4 +1,3 @@
-# 🏦 Kasa & Banka Hesapları
 
 Kasa ve Banka modülü, sitenin tüm nakit varlıklarını (TL, USD, EUR) merkezi bir noktadan yönetmenizi sağlar. Sistem, fiziksel kasalarınız ile banka hesaplarınızı birbirinden ayırarak gerçek zamanlı bakiye takibi yapar.
 
