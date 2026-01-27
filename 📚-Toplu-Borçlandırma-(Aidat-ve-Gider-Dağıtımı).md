@@ -1,5 +1,3 @@
-# 📚 Toplu Borçlandırma (Aidat ve Gider Dağıtımı)
-
 Toplu borçlandırma modülü, yüzlerce daireye saniyeler içinde aidat, demirbaş veya ek gider yansıtmanıza olanak tanıyan profesyonel bir araçtır. Tek tek işlem yapma zahmetini ortadan kaldırır ve veri giriş hatalarını minimize eder.
 
 ![Toplu Borçlandırma Ekranı](https://raw.githubusercontent.com/senkron24/Yonetim_Paneli/refs/heads/main/bulk_debt_sample.png)
