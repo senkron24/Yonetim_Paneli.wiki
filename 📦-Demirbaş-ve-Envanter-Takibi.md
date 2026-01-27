@@ -1,5 +1,3 @@
-# 📦 Demirbaş ve Envanter Takibi
-
 Demirbaş modülü, sitenize ait tüm taşınır varlıkların (el aletleri, temizlik makineleri, jeneratörler, mobilyalar vb.) kayıt altına alınmasını, mali değerlerinin izlenmesini ve personele/sakinlere zimmetlenmesini sağlar.
 
 ![Demirbaş Yönetimi Ekranı](https://raw.githubusercontent.com/senkron24/Yonetim_Paneli/refs/heads/main/fixtures_sample.png)
