@@ -11,8 +11,7 @@ Sistem, klasik muhasebe programlarından farklı olarak **"Akıllı Eşleştirme
     * 🟢 **Yeşil:** Alacaklı (Fazla ödemesi var, sonraki aydan düşülecek)
     * 🔘 **Gri:** Borcu Yok (Hesap dengede)
 
-![Borç Listesi ve Etiketler](image_24a8b7.png_LINKINI_BURAYA_YAPISTIR)
-*(Yukarıdaki `image_24a8b7.png` görselini buraya ekleyin - Etiketlerin göründüğü güzel bir örnek)*
+![Borç Listesi ve Etiketler](https://raw.githubusercontent.com/senkron24/Yonetim_Paneli/refs/heads/main/index2.png)
 
 ---
 
