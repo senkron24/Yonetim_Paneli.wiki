@@ -5,7 +5,7 @@
 ### 🌟 Projeyi Yararlı Buldunuz mu?
 Bu açık kaynak projeye destek olmak için **[GitHub'da Yıldızlayın](https://github.com/senkron24/Yonetim_Paneli)** ⭐
 
-[🏠 Ana Sayfa](Home) • [🐛 Hata Bildir](https://github.com/senkron24/Yonetim_Paneli/issues) • [📥 İndir](https://github.com/senkron24/Yonetim_Paneli/archive/refs/heads/main.zip) • [📞 İletişim](https://github.com/senkron24)
+[🏠 Ana Sayfa](Home) • [🐛 Hata Bildir](https://github.com/senkron24/Yonetim_Paneli/issues) • [📞 İletişim](https://github.com/senkron24)
 
 <br>
 
