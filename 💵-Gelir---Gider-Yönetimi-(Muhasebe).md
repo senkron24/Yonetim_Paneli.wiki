@@ -1,6 +1,6 @@
 Muhasebe modülü, sitenizin tüm finansal hareketlerinin (aidat tahakkukları, tahsilatlar, fatura ödemeleri ve personel maaşları) merkezi defteridir. Sadece bir kayıt tutucu değil, aynı zamanda otomatik faiz hesaplayan ve kasa dengesini koruyan akıllı bir yönetim aracıdır.
 
-![Muhasebe Genel Görünüm](https://raw.githubusercontent.com/senkron24/Yonetim_Paneli/refs/heads/main/transactions_sample.png)
+![Muhasebe Genel Görünüm](https://github.com/senkron24/Yonetim_Paneli/blob/main/gelrigider1.png)
 
 ## 📊 Finansal Durum Paneli
 
