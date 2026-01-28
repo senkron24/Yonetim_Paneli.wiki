@@ -1,7 +1,7 @@
 
 Kasa ve Banka modülü, sitenin tüm nakit varlıklarını (TL, USD, EUR) merkezi bir noktadan yönetmenizi sağlar. Sistem, fiziksel kasalarınız ile banka hesaplarınızı birbirinden ayırarak gerçek zamanlı bakiye takibi yapar.
 
-![Kasa ve Banka Yönetimi](https://raw.githubusercontent.com/senkron24/Yonetim_Paneli/refs/heads/main/accounts_sample.png)
+![Kasa ve Banka Yönetimi](https://github.com/senkron24/Yonetim_Paneli/blob/main/kassaa.png)
 
 ## 💳 Hesap Türleri ve Yönetimi
 
