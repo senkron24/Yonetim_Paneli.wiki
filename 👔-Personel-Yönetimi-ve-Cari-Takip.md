@@ -1,6 +1,6 @@
 Personel modülü, sitenizde görevli çalışanların özlük bilgilerini, izin süreçlerini ve finansal hakedişlerini yöneten profesyonel bir İK ve ön muhasebe aracıdır. Personelin sadece bilgilerini tutmakla kalmaz, borç/alacak dengesini kuruşu kuruşuna takip eder.
 
-![Personel Yönetimi Ekranı](https://raw.githubusercontent.com/senkron24/Yonetim_Paneli/refs/heads/main/staff_sample.png)
+![Personel Yönetimi Ekranı](https://github.com/senkron24/Yonetim_Paneli/blob/main/Personel.png)
 
 ## 👤 Özlük Bilgileri ve Kart Yönetimi
 Her personel için detaylı bir dijital kart oluşturulur. Bu kart şunları içerir:
